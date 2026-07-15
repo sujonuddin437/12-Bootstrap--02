@@ -1,0 +1,22 @@
+@media (max-width: 768px) { 
+    #nav {
+        padding: 10px !important;
+    }
+    #nav .menu{
+        font-size: 35px;
+        border: 0;
+        background: transparent;
+    }
+    #offcanvasExample{
+        width: 70%;
+    }
+    #offcanvasExample a{
+        padding: 10px 0;
+        text-transform: uppercase;
+
+    }
+    #hero .first{
+        width: 100%;
+    }
+    
+ }

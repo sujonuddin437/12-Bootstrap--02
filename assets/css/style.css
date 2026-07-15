@@ -1,0 +1,96 @@
+:root {
+    --font-family: "Poppins", sans-serif;
+    --second-family: "PT Sans", sans-serif;
+    --third-family: "Potta One", sans-serif;
+    --font3: "Baloo Da 2", sans-serif;
+}
+
+body {
+    font-family: var(--font-family);
+}
+
+li {
+    list-style: none;
+}
+
+
+/* =================== NAB START ======================  */
+#nav ul a {
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 15px;
+    line-height: 200%;
+    color: #353535;
+    padding: 18px 20px;
+    position: relative;
+    text-transform: uppercase;
+}
+
+#nav ul a::after {
+    content: '';
+    position: absolute;
+    width: 0%;
+    height: 1px;
+    background: #353535;
+    left: 0;
+    bottom: 0;
+    transition: 0.5s ease;
+    visibility: hidden;
+    opacity: 0;
+}
+
+#nav ul a:hover::after {
+    width: 100%;
+    visibility: visible;
+    opacity: 1;
+}
+
+
+/* =================== NAB END ======================= */
+
+/* =================== HERO START ======================  */
+#hero h5 {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 24px;
+    color: #353535;
+}
+
+#hero .title h2 {
+    font-family: var(--second-family);
+    font-weight: 700;
+    font-size: 64px;
+    color: #353535;
+}
+
+#hero .title p {
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 20px;
+line-height: 190%;
+color: #353535;
+}
+#hero .title a {
+  font-family: var(--font-family);
+font-weight: 600;
+font-size: 20px;
+line-height: 180%;
+color: #fff;
+padding: 16px 40px;
+background: #fc0;
+border-radius: 20px;
+}
+
+#hero .title .dow{
+    font-family: var(--font-family);
+font-weight: 500;
+font-size: 20px;
+line-height: 180%;
+color: #353535;
+padding: 16px ;
+background: #fff;
+border: 1px solid;
+margin-left: 10px;
+}
+
+/* =================== HERO END ======================= */
